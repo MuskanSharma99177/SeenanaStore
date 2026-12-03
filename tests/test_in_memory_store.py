@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from SeenanaStore.datastore.in_memory_store import InMemoryStore
+from datastore.in_memory_store import InMemoryStore
 
 
 def lru_keys(store):

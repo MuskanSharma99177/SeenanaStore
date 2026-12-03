@@ -1,6 +1,6 @@
 import unittest
 
-from SeenanaStore.datastore.lru import LRU
+from datastore.lru import LRU
 
 
 def forward_values(lru):

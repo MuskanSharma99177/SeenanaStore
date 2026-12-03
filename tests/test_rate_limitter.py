@@ -8,8 +8,8 @@ from fastapi.testclient import TestClient
 from starlette.requests import Request
 from starlette.responses import Response
 
-from SeenanaStore.middleware import rate_limitter as rate_limit_module
-from SeenanaStore.routes.rate_limit_routes import router as rate_limit_router
+from middleware import rate_limitter as rate_limit_module
+from routes.rate_limit_routes import router as rate_limit_router
 
 
 class RateLimiterTest(unittest.TestCase):

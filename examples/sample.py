@@ -1,4 +1,4 @@
-from SeenanaStore.datastore.lru import LRU, Node
+from datastore.lru import LRU, Node
 data = ['a','b','c']
 
 lrucache = LRU()

@@ -19,7 +19,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(lifespan=lifespan)
 app.middleware("http")(rate_limitter)
 app.include_router(storerouter)
-app.include_router(rate_limit_router)
+# app.include_router(rate_limit_router)
 
 @app.get("/")
 def health_check():
