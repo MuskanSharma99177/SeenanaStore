@@ -16,7 +16,16 @@ async def lifespan(app: FastAPI):
     yield
     store.save()
 
-app = FastAPI(lifespan=lifespan)
+app = FastAPI(
+    title="SeenanaStore",
+    description=(
+        "Redis-inspired in-memory key-value datastore "
+        "with LRU eviction, TTL expiration, persistence "
+        "and API rate limiting."
+    ),
+    version="1.0.0",
+    lifespan=lifespan
+)
 app.middleware("http")(rate_limitter)
 app.include_router(storerouter)
 # app.include_router(rate_limit_router)
